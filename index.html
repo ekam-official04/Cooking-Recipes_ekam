@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Delicious Recipes — Home</title>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Delicious <span>Recipes</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="recipe1.html">Pasta</a></li>
+      <li><a href="recipe2.html">Biryani</a></li>
+      <li><a href="recipe3.html">Pancakes</a></li>
+      <li><a href="recipe4.html">Salad</a></li>
+      <li><a href="recipe5.html">Chocolate Cake</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <span class="tag">🍳 Cook Something Amazing</span>
+        <h1>Recipes Made with <em>Love</em> &amp; Flavour</h1>
+        <p>From quick weeknight dinners to indulgent weekend treats — explore a handpicked collection of recipes that bring the joy of cooking home.</p>
+        <div>
+          <a href="recipe1.html" class="btn btn-primary">Explore Recipes</a>
+          <a href="#featured" class="btn btn-outline">See Featured</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="number">5+</span>
+            <span class="label">Recipes</span>
+          </div>
+          <div class="stat-card">
+            <span class="number">3</span>
+            <span class="label">Categories</span>
+          </div>
+          <div class="stat-card">
+            <span class="number">∞</span>
+            <span class="label">Flavours</span>
+          </div>
+        </div>
+        <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:1.4rem;margin-top:0.5rem;">
+          <p style="color:var(--light-brown);font-size:0.85rem;font-style:italic;">"Cooking is love made visible. Find your next favourite dish below."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO SECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="intro-section">
+        <div class="intro-text">
+          <span class="eyebrow" style="font-size:0.7rem;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:500;">About Us</span>
+          <h2>Where Every Meal Tells a Story</h2>
+          <p>We believe cooking is about more than just food — it's about the warmth of a shared table, the memories created in the kitchen, and the simple joy of making something delicious from scratch.</p>
+          <p>Whether you're a first-time cook or an experienced home chef, our step-by-step recipes are crafted to guide you with ease and inspire creativity.</p>
+          <div class="intro-features">
+            <div class="feature-item">
+              <div class="icon">🥗</div>
+              <span>Balanced meals for every lifestyle</span>
+            </div>
+            <div class="feature-item">
+              <div class="icon">⏱️</div>
+              <span>Clear prep &amp; cook times for every recipe</span>
+            </div>
+            <div class="feature-item">
+              <div class="icon">🌍</div>
+              <span>Cuisines from around the world</span>
+            </div>
+          </div>
+        </div>
+        <div class="intro-image">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&q=80" alt="Fresh ingredients on a kitchen table"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED RECIPES -->
+  <section class="section bg-warm" id="featured">
+    <div class="container">
+
+      <!-- Search Bar (UI only) -->
+      <div class="search-bar-wrap">
+        <div class="search-bar">
+          <input type="text" placeholder="Search for a recipe…" />
+          <button>Search</button>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <span class="eyebrow">Our Collection</span>
+        <h2>Featured Recipes</h2>
+        <p>Handpicked dishes ranging from comforting classics to fresh favourites. Dive in!</p>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="category-tabs">
+        <a class="tab active" href="#">All</a>
+        <a class="tab" href="#">Vegetarian</a>
+        <a class="tab" href="#">Non-Veg</a>
+        <a class="tab" href="#">Desserts</a>
+      </div>
+
+      <!-- Featured Banner -->
+      <div class="featured-banner">
+        <div>
+          <span class="badge">⭐ Editor's Pick</span>
+          <h3>Classic Chicken Biryani</h3>
+          <p>Fragrant basmati rice layered with tender spiced chicken — a true celebration dish that fills the house with an irresistible aroma.</p>
+          <a href="recipe2.html" class="btn btn-primary">View Recipe</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=400&q=80" alt="Biryani"/>
+      </div>
+
+      <!-- Recipe Cards -->
+      <div class="recipes-grid">
+
+        <div class="recipe-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500&q=80" alt="Pasta Aglio e Olio"/>
+            <span class="card-badge">Vegetarian</span>
+          </div>
+          <div class="card-body">
+            <p class="card-category">Italian · Pasta</p>
+            <h3>Pasta Aglio e Olio</h3>
+            <p>Silky spaghetti tossed with golden garlic, red chilli flakes, parsley, and a good glug of olive oil. Simple and stunning.</p>
+            <div class="card-meta">
+              <span>⏱ 25 min</span>
+              <span>👤 2 servings</span>
+              <span>🟢 Easy</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a href="recipe1.html">View Recipe →</a>
+          </div>
+        </div>
+
+        <div class="recipe-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=500&q=80" alt="Chicken Biryani"/>
+            <span class="card-badge">Non-Veg</span>
+          </div>
+          <div class="card-body">
+            <p class="card-category">Indian · Rice</p>
+            <h3>Chicken Biryani</h3>
+            <p>Aromatic basmati layered with marinated chicken, fried onions, saffron milk and fresh mint — cooked dum style.</p>
+            <div class="card-meta">
+              <span>⏱ 90 min</span>
+              <span>👤 4 servings</span>
+              <span>🟡 Medium</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a href="recipe2.html">View Recipe →</a>
+          </div>
+        </div>
+
+        <div class="recipe-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=500&q=80" alt="Fluffy Pancakes"/>
+            <span class="card-badge">Vegetarian</span>
+          </div>
+          <div class="card-body">
+            <p class="card-category">American · Breakfast</p>
+            <h3>Fluffy Buttermilk Pancakes</h3>
+            <p>Thick, golden and wonderfully fluffy — the ultimate breakfast stack. Top with maple syrup and fresh berries.</p>
+            <div class="card-meta">
+              <span>⏱ 20 min</span>
+              <span>👤 3 servings</span>
+              <span>🟢 Easy</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a href="recipe3.html">View Recipe →</a>
+          </div>
+        </div>
+
+        <div class="recipe-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&q=80" alt="Greek Salad"/>
+            <span class="card-badge">Vegetarian</span>
+          </div>
+          <div class="card-body">
+            <p class="card-category">Mediterranean · Salad</p>
+            <h3>Greek Village Salad</h3>
+            <p>Crisp cucumbers, ripe tomatoes, Kalamata olives, red onion and creamy feta — dressed with lemon and oregano.</p>
+            <div class="card-meta">
+              <span>⏱ 10 min</span>
+              <span>👤 2 servings</span>
+              <span>🟢 Easy</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a href="recipe4.html">View Recipe →</a>
+          </div>
+        </div>
+
+        <div class="recipe-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&q=80" alt="Chocolate Cake"/>
+            <span class="card-badge">Dessert</span>
+          </div>
+          <div class="card-body">
+            <p class="card-category">Baking · Dessert</p>
+            <h3>Dark Chocolate Layer Cake</h3>
+            <p>A decadent double-layer chocolate cake with silky ganache frosting — the only chocolate cake recipe you'll ever need.</p>
+            <div class="card-meta">
+              <span>⏱ 65 min</span>
+              <span>👤 10 servings</span>
+              <span>🔴 Hard</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <a href="recipe5.html">View Recipe →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Delicious <span>Recipes</span></div>
+        <p>A handcrafted collection of recipes for home cooks. Made with love, one dish at a time.</p>
+      </div>
+      <div>
+        <h4>Recipes</h4>
+        <ul>
+          <li><a href="recipe1.html">Pasta Aglio e Olio</a></li>
+          <li><a href="recipe2.html">Chicken Biryani</a></li>
+          <li><a href="recipe3.html">Fluffy Pancakes</a></li>
+          <li><a href="recipe4.html">Greek Salad</a></li>
+          <li><a href="recipe5.html">Chocolate Cake</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#">Vegetarian</a></li>
+          <li><a href="#">Non-Veg</a></li>
+          <li><a href="#">Desserts</a></li>
+          <li><a href="#">Breakfast</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Delicious Recipes. All rights reserved.</span>
+      <span>Made with ❤️ by <strong>Your Name</strong></span>
+    </div>
+  </footer>
+
+</body>
+</html>
